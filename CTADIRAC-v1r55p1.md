@@ -4,7 +4,7 @@ The main change in this release is that it depends on a new DIRAC major release 
 Detailed informations can be found at https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r0.
 In this release `Externals` and `Lcgbundle` packages are replaced by `DIRACOS` (https://github.com/DIRACGrid/DIRACOS). 
 DIRACOS aims at bringing in one archive all the dependencies needed by DIRAC to run Agents, Services and clients. It is not intended to perform interactive tasks (debugging, file editing, etc). We are aware than some "basic" tools won't work (less, emacs, etc). They won't be fixed.
-During this upgrade, some DIRAC servers have been also migrated to new ones so that CTADIRAC client should be reconfigured (see below).
+During this upgrade, some DIRAC servers have been also migrated to new ones so that CTADIRAC client should be reconfigured (see the **Client update** section below).
 
 **Supported platforms**
 =======================
@@ -32,7 +32,7 @@ For all platforms the CTADIRAC client can be installed in a container. An up-to-
 
 **Job API**
 ===========
-The `submit` method of DIRAC.Interfaces.API.Dirac module is deprecated and it should be replaced by
+The `submit` method of `DIRAC.Interfaces.API.Dirac` module is deprecated and it should be replaced by
 `submitJob` as in the exemple below:
 
 ```
