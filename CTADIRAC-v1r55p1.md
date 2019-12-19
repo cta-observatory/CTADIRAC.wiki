@@ -1,6 +1,7 @@
 **CTADIRAC v1r55p1**
 ====================
-The main change in this release is that it depends on DIRAC v7r0, which introduces several changes. Detailed informations can be found at https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r0.
+The main change in this release is that it depends on a new DIRAC major release v7r0.
+Detailed informations can be found at https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r0.
 The major change for the CTADIRAC client is that `Externals` and `Lcgbundle` packages are replaced by `DIRACOS` (https://github.com/DIRACGrid/DIRACOS). 
 The supported platforms are SL6/CC7. Other linux platforms are regularly tested but no support is provided. 
 Note that **MacOS is not supported anymore**.
