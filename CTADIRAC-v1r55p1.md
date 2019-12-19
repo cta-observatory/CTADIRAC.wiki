@@ -2,8 +2,12 @@
 ====================
 The main change in this release is that it depends on a new DIRAC major release v7r0.
 Detailed informations can be found at https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r0.
-The major change for the CTADIRAC client is that `Externals` and `Lcgbundle` packages are replaced by `DIRACOS` (https://github.com/DIRACGrid/DIRACOS). 
-The supported platforms are SL6/CC7. Other linux platforms are regularly tested but no support is provided. 
+In this release `Externals` and `Lcgbundle` packages are replaced by `DIRACOS` (https://github.com/DIRACGrid/DIRACOS). 
+DIRACOS aims at bringing in one archive all the dependencies needed by DIRAC to run Agents, Services and clients. It is not intended to perform interactive tasks (debugging, file editing, etc). We are aware than some "basic" tools won't work (less, emacs, etc). They won't be fixed.
+
+**Supported platforms**
+=======================
+Supported platforms are SL6/CC7. Other linux platforms are regularly tested but no support is provided. 
 Note that **MacOS is not supported anymore**.
 For all platforms not supporting the native DIRAC client we recommend to use a docker or singularity container. An up-to-date singularity container with CTADIRAC v1r55p1 installed is available (see [CTADIRAC singularity container](https://forge.in2p3.fr/projects/cta_dirac/wiki/CTA-DIRAC_Users_Guide#Run-the-CTADIRAC-singularity-container)).
 Some DIRAC servers have been also migrated during this upgrade so that CTADIRAC client should be reconfigured (see below).
