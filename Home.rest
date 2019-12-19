@@ -1,0 +1,15 @@
+=====================================
+CTADIRAC Project
+=====================================
+
+CTADIRAC is a customized version of the DIRAC interware. Full documentation of DIRAC can be found at http://dirac.readthedocs.io/en/integration/index.html.
+CTADIRAC specific documentation can be found at https://forge.in2p3.fr/projects/cta_dirac/wiki.
+
+Release information:
+--------------------
+   `DIRAC v7r1: What's new?, How to update? <https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r1>`_    
+   `DIRAC v7r1: What's new?, How to update? <https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r1>`_    
+
+Tutorials:
+----------
+   `DIRAC Tutorials <https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-Tutorials>`_.
