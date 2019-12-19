@@ -24,7 +24,7 @@ For all platforms the CTADIRAC client can be installed in a container. An up-to-
 
 ```
   mv dirac-install.py  dirac-install_backup.py
-  wget --no-check-certificate "https://github.com/DIRACGrid/DIRAC/raw/v7r0p7/Core/scripts/dirac-install.py"
+  wget --no-check-certificate "https://github.com/DIRACGrid/DIRAC/raw/v7r0p8/Core/scripts/dirac-install.py"
   rm etc/dirac.cfg
   dirac-configure defaults-CTA.cfg
   python dirac-install.py -V CTA -v
