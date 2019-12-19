@@ -11,6 +11,7 @@ For all platforms not supporting the native DIRAC client we recommend to use a d
 For a fresh installation follow the usual procedure:
 https://forge.in2p3.fr/projects/cta_dirac/wiki/CTA-DIRAC_Users_Guide#CTADIRAC-client-installation
 To update an existing installation:
+
 `mv bashrc bashrc_backup`
 `(note that cshrc is not supported anymore)`
 `mv dirac-install.py  dirac-install_backup.py`
