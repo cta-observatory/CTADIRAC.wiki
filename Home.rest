@@ -7,8 +7,7 @@ CTADIRAC specific documentation can be found at https://forge.in2p3.fr/projects/
 
 Release information:
 --------------------
-   `DIRAC v7r1: What's new?, How to update? <https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r1>`_    
-   `DIRAC v7r1: What's new?, How to update? <https://github.com/DIRACGrid/DIRAC/wiki/DIRAC-v7r1>`_    
+   `CTADIRAC v1r55p1: What's new?, How to update? <https://github.com/cta-observatory/CTADIRAC/wiki/CTADIRAC-v1r55p1>`_    
 
 Tutorials:
 ----------
