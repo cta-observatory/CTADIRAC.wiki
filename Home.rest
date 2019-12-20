@@ -5,8 +5,8 @@ CTADIRAC Project
 CTADIRAC is a customized version of the DIRAC interware. Full documentation of DIRAC can be found at http://dirac.readthedocs.io/en/integration/index.html.
 CTADIRAC specific documentation can be found at https://forge.in2p3.fr/projects/cta_dirac/wiki.
 
-Release information:
---------------------
+Release informations:
+---------------------
    `CTADIRAC v1r55p1: What's new?, How to update? <https://github.com/cta-observatory/CTADIRAC/wiki/CTADIRAC-v1r55p1>`_    
 
 Tutorials:
